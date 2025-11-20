@@ -1,0 +1,42 @@
+.info {
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    /* Cyberpunk font if available, fallback to sans-serif */
+}
+
+.turn,
+.winner {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.X {
+    color: #00f3ff;
+    text-shadow: 0 0 10px #00f3ff;
+}
+
+.O {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.reset {
+    background: transparent;
+    border: 1px solid #00f3ff;
+    color: #00f3ff;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+
+.reset:hover {
+    background: #00f3ff;
+    color: #000;
+    box-shadow: 0 0 20px #00f3ff;
+}
