@@ -14,4 +14,3 @@
 ## ESLint設定の拡張
 
 本番アプリケーションを開発する場合は、型認識可能なリントルールを有効にしたTypeScriptの使用を推奨します。TypeScriptと[`typescript-eslint`](https://typescript-eslint.io)をプロジェクトに統合する方法については、[TSテンプレート](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts)を確認してください。
-
