@@ -6,7 +6,6 @@ import './App.css';
 
 function App() {
   const { board, xMoves, oMoves, turn, winner, handleMove, resetGame } = useGameState();
-
   const nextToRemoveIndex = !winner && (turn === 'X' ? xMoves : oMoves).length === 3
     ? (turn === 'X' ? xMoves[0] : oMoves[0])
     : null;
